@@ -1,5 +1,7 @@
 # SMART MENTAL WELLNESS ASSISTANT
 
+![Demo](docs/demo.gif)
+
 Production-quality academic prototype for an **AI-Assisted Multimodal Wellness Platform** combining text emotion recognition, facial-expression analysis, multimodal emotion fusion, crisis screening, stressor detection, longitudinal mood tracking, mood forecasting, personalized CBT-inspired/mindfulness interventions, user feedback learning, explainable AI, and privacy controls.
 
 > [!IMPORTANT]
