@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
 
 from pymongo import ASCENDING, DESCENDING, MongoClient
-from pymongo.database import Database
+from pymongo.database import Database as MongoDatabase
 from pymongo.errors import PyMongoError
 
 from app.config import settings
@@ -40,7 +40,7 @@ class Database:
             )
         return self._client
 
-    def db(self) -> Database:
+    def db(self) -> MongoDatabase:
         return self.client()[settings.mongodb_database]
 
     def ping(self) -> bool:
