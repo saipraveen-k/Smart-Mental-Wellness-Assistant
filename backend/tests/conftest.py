@@ -1,6 +1,10 @@
+import os
 from pathlib import Path
 
 import pytest
+
+# Keep test records out of the real database. Set before the app reads its settings.
+os.environ["MONGODB_DATABASE"] = "mental_wellness_test"
 
 ARTIFACTS = Path(__file__).resolve().parents[2] / "ml" / "artifacts"
 TRAINED = any((ARTIFACTS / "text_emotion" / "model").glob("*.safetensors"))

@@ -14,6 +14,10 @@ jobs:
     defaults:
       run:
         working-directory: backend
+    services:
+      mongo:
+        image: mongo:8
+        ports: ["27017:27017"]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v6
